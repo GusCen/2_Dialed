@@ -1,0 +1,17 @@
+{
+  "name": "Dialed - MTB Suspension",
+  "short_name": "Dialed",
+  "description": "Professional mountain bike suspension calculator and AI assistant for optimal ride settings.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
